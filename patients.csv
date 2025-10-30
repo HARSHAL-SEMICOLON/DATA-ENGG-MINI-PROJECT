@@ -1,0 +1,103 @@
+patient_id,name,age,phone,email,diagnosis,admitted_on
+P301,Aarav Sharma,45,9820112345,aarav.sharma@email.com,Hypertension,2025-10-01
+P302,Diya Patel,29,,diya.patel@email.com,Diabetes,2025-10-01
+P303,Rohan Mehra,62,9876543210,rohan.mehra@email.com,Asthma,2025-10-02
+P304,Isha Singh,,8887776655,isha.singh@email.com,Migraine,2025-10-02
+P305,Vikram Reddy,33,9001234567,vikram.reddy-invalid,Appendicitis,2025-10-03
+P306,Anaya Desai,71,98765,anaya.desai@email.com,Arthritis,2025-10-04
+P307,Kabir Gupta,38,7012345678,kabir.gupta@email.com,Pneumonia,2025-10-04
+P301,Aarav Sharma,45,9820112345,aarav.sharma@email.com,Hypertension,2025-10-01
+P308,Mira Iyer,24,9988776655,mira.iyer@email.com,Fracture,2025-10-05
+P309,Arjun Joshi,48,9123456789,,Dengue,2025-10-05
+P310,Sanya Verma,51,9811122334,sanya.verma@email.com,Cataract,2025-10-06
+P311,Advik Nair,19,9922334455,advik.nair@email.com,Viral Fever,2025-10-06
+P312,Priya Chauhan,35,9345678901,priya.chauhan@email,Typhoid,2025-10-07
+P313,Sameer Malhotra,44,9456789012,sameer.malhotra@email.com,Jaundice,2025-10-08
+P314,Kiara Khanna,28,,kiara.khanna@email.com,Malaria,2025-10-08
+P315,Reyansh Kumar,56,9678901234,reyansh.kumar@email.com,Cardiac Arrest,2025-10-09
+P316,Zoya Agarwal,31,9789012345,zoya.agarwal@email.com,Food Poisoning,2025-10-09
+P317,Vihaan Iyer,65,9890123456,vihaan.iyer@email.com,Kidney Stones,2025-10-10
+P318,Myra Sharma,22,,myra.sharma@email.com,Tonsillitis,2025-10-11
+P319,Sai Reddy,47,912345678,sai.reddy@email.com,Bronchitis,2025-10-11
+P320,Anika Singh,39,9234567890,anika.singh@email.com,Anemia,2025-10-12
+P321,Ishaan Mehra,53,9345678901,ishaan.mehra@email.com,Cholesterol,2025-10-12
+P315,Reyansh Kumar,56,9678901234,reyansh.kumar@email.com,Cardiac Arrest,2025-10-09
+P322,Navya Patel,27,9456789012,navya.patel@email.com,Gallstones,2025-10-13
+P323,Dhruv Gupta,36,9567890123,dhruv.gupta,Allergy,2025-10-14
+P324,Avni Desai,41,9678901234,avni.desai@email.com,Sinusitis,2025-10-14
+P325,Aryan Kumar,25,,aryan.kumar@email.com,Conjunctivitis,2025-10-15
+P326,Riya Verma,30,9890123456,riya.verma@email.com,Vertigo,2025-10-16
+P327,Vivaan Nair,49,9901234567,vivaan.nair@email.com,Gastritis,2025-10-16
+P328,Saanvi Chauhan,58,,saanvi.chauhan@email.com,Osteoporosis,2025-10-17
+P329,Aditya Malhotra,64,9123456789,aditya.malhotra@email.com,Gout,2025-10-17
+P330,Siya Khanna,23,9234567890,siya.khanna,COVID-19,2025-10-18
+P331,Krish Agarwal,34,9345678901,krish.agarwal@email.com,Insomnia,2025-10-19
+P332,Anvi Reddy,29,9456789012,anvi.reddy@email.com,Spondylitis,2025-10-19
+P333,Arnav Singh,43,9567890123,arnav.singh@email.com,Piles,2025-10-20
+P334,Aisha Iyer,55,9678901234,aisha.iyer@email.com,Hernia,2025-10-20
+P335,Shaurya Joshi,37,9789012345,shaurya.joshi@email.com,Ulcer,2025-10-21
+P336,Kavya Sharma,26,9890123456,kavya.sharma@email.com,Obesity,2025-10-22
+P337,Yash Mehra,68,,yash.mehra@email.com,Depression,2025-10-22
+P338,Prisha Patel,32,9112233445,prisha.patel@email.com,Anxiety,2025-10-23
+P339,Parth Gupta,50,9223344556,parth.gupta@email.com,Acidity,2025-10-23
+P340,Ananya Desai,21,9334455667,ananya.desai@email.com,UTI,2025-10-24
+P341,Veer Kumar,46,9445566778,veer.kumar@email.com,Eczema,2025-10-25
+P342,Amaira Verma,33,,amaira.verma@email.com,Psoriasis,2025-10-25
+P343,Neel Nair,59,9667788990,neel.nair@email.com,Sciatica,2025-10-26
+P344,Shanaya Chauhan,28,9778899001,shanaya.chauhan@email.com,Glaucoma,2025-10-26
+P345,Rudra Malhotra,61,9889900112,rudra.malhotra@email.com,Varicose Veins,2025-10-27
+P346,Sara Khanna,20,9990011223,sara.khanna@email.com,Pelvic Pain,2025-10-28
+P347,Om Agarwal,72,912345678901,om.agarwal@email.com,Fatty Liver,2025-10-28
+P348,Mahi Reddy,35,9101122334,mahi.reddy@email.com,Irritable Bowel Syndrome,2025-10-29
+P349,Laksh Singh,52,9212233445,laksh.singh@email.com,GERD,2025-10-29
+P350,Aadhya Iyer,40,,aadhya.iyer@email.com,Celiac Disease,2025-10-29
+P351,Nikhil Roy,30,9876543211,nikhil.roy@email.com,Hypertension,2025-10-30
+P352,Pooja Hegde,27,9876543212,pooja.hegde@email.com,Diabetes,2025-10-30
+P353,Karan Gill,48,,karan.gill@email.com,Asthma,2025-10-31
+P354,Simran Kaur,35,9876543214,simran.kaur@email.com,Migraine,2025-10-31
+P355,Ravi Thakur,55,9876543215,ravi.thakur-invalid,Appendicitis,2025-11-01
+P356,Sonia Rao,63,12345,sonia.rao@email.com,Arthritis,2025-11-01
+P357,Arjun Bedi,29,9876543217,arjun.bedi@email.com,Pneumonia,2025-11-02
+P358,Tara Khanna,42,9876543218,tara.khanna@email.com,Fracture,2025-11-02
+P359,Rohan Kapoor,31,9876543219,,Dengue,2025-11-03
+P360,Aditi Mishra,22,9876543220,aditi.mishra@email.com,Cataract,2025-11-03
+P361,Varun Das,50,9876543221,varun.das@email.com,Viral Fever,2025-11-04
+P362,Ishita Bose,33,9876543222,ishita.bose@email,Typhoid,2025-11-04
+P363,Neil Reddy,46,9876543223,neil.reddy@email.com,Jaundice,2025-11-05
+P364,Esha Gupta,26,,esha.gupta@email.com,Malaria,2025-11-05
+P365,Kunal Mehta,59,9876543225,kunal.mehta@email.com,Cardiac Arrest,2025-11-06
+P366,Zara Khan,32,9876543226,zara.khan@email.com,Food Poisoning,2025-11-06
+P367,Ayaan Ali,67,9876543227,ayaan.ali@email.com,Kidney Stones,2025-11-07
+P368,Myra Singh,23,,myra.singh@email.com,Tonsillitis,2025-11-07
+P369,Ved Sharma,44,9876543,ved.sharma@email.com,Bronchitis,2025-11-08
+P370,Nisha Patel,40,9876543230,nisha.patel@email.com,Anemia,2025-11-08
+P371,Leo Desai,55,9876543231,leo.desai@email.com,Cholesterol,2025-11-09
+P372,Naina Kumar,28,9876543232,naina.kumar@email.com,Gallstones,2025-11-09
+P373,Ronit Roy,37,9876543233,ronit.roy,Allergy,2025-11-10
+P374,Dia Mirza,42,9876543234,dia.mirza@email.com,Sinusitis,2025-11-10
+P375,Kabir Khan,26,,kabir.khan@email.com,Conjunctivitis,2025-11-11
+P376,Rhea Nair,31,9876543236,rhea.nair@email.com,Vertigo,2025-11-11
+P377,Shaan Verma,50,9876543237,shaan.verma@email.com,Gastritis,2025-11-12
+P378,Sia Reddy,60,,sia.reddy@email.com,Osteoporosis,2025-11-12
+P379,Arun Khanna,66,9876543239,arun.khanna@email.com,Gout,2025-11-13
+P380,Tia Agarwal,24,9876543240,tia.agarwal,COVID-19,2025-11-13
+P381,Jay Singh,35,9876543241,jay.singh@email.com,Insomnia,2025-11-14
+P382,Eva Iyer,30,9876543242,eva.iyer@email.com,Spondylitis,2025-11-14
+P383,Raj Mehra,44,9876543243,raj.mehra@email.com,Piles,2025-11-15
+P384,Lara Joshi,57,9876543244,lara.joshi@email.com,Hernia,2025-11-15
+P385,Samir Gupta,39,9876543245,samir.gupta@email.com,Ulcer,2025-11-16
+P386,Mona Sharma,27,9876543246,mona.sharma@email.com,Obesity,2025-11-16
+P387,Vir Das,70,,vir.das@email.com,Depression,2025-11-17
+P388,Preeti Patel,33,9876543248,preeti.patel@email.com,Anxiety,2025-11-17
+P389,Umar Syed,52,9876543249,umar.syed@email.com,Acidity,2025-11-18
+P390,Jia Desai,22,9876543250,jia.desai@email.com,UTI,2025-11-18
+P391,Dev Kumar,47,9876543251,dev.kumar@email.com,Eczema,2025-11-19
+P392,Aliya Verma,34,,aliya.verma@email.com,Psoriasis,2025-11-19
+P393,Yuvraj Nair,61,9876543253,yuvraj.nair@email.com,Sciatica,2025-11-20
+P394,Myra Chauhan,29,9876543254,myra.chauhan@email.com,Glaucoma,2025-11-20
+P395,Prem Malhotra,63,9876543255,prem.malhotra@email.com,Varicose Veins,2025-11-21
+P396,Sana Khanna,21,9876543256,sana.khanna@email.com,Pelvic Pain,2025-11-21
+P397,Omkar Agarwal,74,9876543257,omkar.agarwal@email.com,Fatty Liver,2025-11-22
+P398,Mina Reddy,36,9876543258,mina.reddy@email.com,Irritable Bowel Syndrome,2025-11-22
+P399,Lakshay Singh,54,9876543259,lakshay.singh@email.com,GERD,2025-11-23
+P400,Aanya Iyer,41,,aanya.iyer@email.com,Celiac Disease,2025-11-23
